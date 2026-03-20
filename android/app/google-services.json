@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "627484555679",
+    "firebase_url": "https://contently-53275-default-rtdb.firebaseio.com",
+    "project_id": "contently-53275",
+    "storage_bucket": "contently-53275.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627484555679:android:adb036e234d841ef74e5aa",
+        "android_client_info": {
+          "package_name": "com.contently.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627484555679-ui0qrnr7lgapkr2b0ajvi95v3fi0sib1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARXtbNKru4jOK95AT7tdsONPPhdXflXdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627484555679-ui0qrnr7lgapkr2b0ajvi95v3fi0sib1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627484555679:android:eb6dc518a47d65f074e5aa",
+        "android_client_info": {
+          "package_name": "com.contently.contently"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627484555679-ui0qrnr7lgapkr2b0ajvi95v3fi0sib1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARXtbNKru4jOK95AT7tdsONPPhdXflXdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627484555679-ui0qrnr7lgapkr2b0ajvi95v3fi0sib1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
